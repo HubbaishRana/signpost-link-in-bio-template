@@ -1,0 +1,19 @@
+/*! Signpost · Tailwind CSS theme · Motionmart · © 2026 Motionmart. MIT License. */
+/* Tailwind CSS v4. Import this file once, after Tailwind, in your global CSS:
+ *   @import "tailwindcss";
+ *   @import "./signpost.css";
+ * The pack colours become Tailwind colours (bg-signpost-accent, text-signpost-ink, border-signpost-accent/40 ...),
+ * and changing them here recolours every Signpost component as well.
+ * Tailwind CSS v3: keep only the :root block with the hex values, and add
+ *   colors: { 'signpost-accent': 'var(--signpost-accent)', 'signpost-ink': 'var(--signpost-ink)' } to theme.extend in tailwind.config. */
+@theme {
+  --color-signpost-accent: #8800b4;
+  --color-signpost-ink: #ffffff;
+}
+
+@layer base {
+  :root {
+    --signpost-accent: var(--color-signpost-accent);
+    --signpost-ink: var(--color-signpost-ink);
+  }
+}
